@@ -20,10 +20,8 @@ My focus is on the **defensive side of security** — detecting real attacks, an
 - 🌱 **Learning on the side:** English · Basketball
 
 ---
-## 🛡️ Featured Project — SOC-Automation | Wazhu | Shuffle | TheHive
- 
-> *A hands-on SOC lab built to detect and analyze real security incidents.*
- 
+## 🛡️ Featured Project — [SOC-Automation](https://github.com/felix3224/soc-wazuh-homelab)| Wazhu | Shuffle | TheHive
+
 [![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-blue)](https://wazuh.com/)
 [![SOAR](https://img.shields.io/badge/SOAR-Shuffle-orange)](https://shuffle.io/)
 [![IR](https://img.shields.io/badge/IR-TheHive-yellow)](https://strangebee.com/thehive/)
@@ -41,14 +39,10 @@ This lab simulates a small SOC environment where I monitor, detect, create Rule 
 
 **Attack scenarios covered (MITRE ATT&CK):**
 - `T1003.001` — Credential Dumping
- 
-This was my most recent project and the one where the concepts really clicked — from agent deployment and log collection to correlating alerts and investigating attacker behavior in a realistic monitored environment.
 
 ---
 
-## 🔐 Featured Project — Threat Detection Lab
-
-> *A functional SOC environment running on a single VM with only 3.2 GB RAM.*
+## 🔐 Featured Project — [Threat Detection Lab](https://github.com/felix3224/Threat-Detection-Lab)
 
 [![Repo](https://img.shields.io/badge/GitHub-Threat--Detection--Lab-181717?style=for-the-badge&logo=github)](https://github.com/felix3224/Threat-Detection-Lab)
 [![Status](https://img.shields.io/badge/status-active-success?style=for-the-badge)](https://github.com/felix3224/Threat-Detection-Lab)
@@ -69,6 +63,19 @@ This was my most recent project and the one where the concepts really clicked �
 
 - `T1595` — Active Scanning via Nmap → detected by Zeek `conn.log`
 - `T1190` — SQL Injection against vulnerable web app → logged in `attacks.log`
+
+---
+
+## 📂 Repositories
+
+| Project | Description | Stack |
+|---|---|---|
+| [ SOC-Automation-Lab](https://github.com/felix3224/soc-wazuh-homelab) | Detection of Mitre Atack: T1003 | Wazuh - Shuffle - TheHive |
+| [🛡️ Threat-Detection-Lab](https://github.com/felix3224/Threat-Detection-Lab) | SOC lab: attack detection with Zeek + ELK | Shell - Ubuntu - Elastic |
+| [🎮 rpg-python](https://github.com/felix3224/rpg-python) | Text RPG to practice OOP concepts | Python - POO - LLM |
+| [🎓 University-studies](https://github.com/felix3224/University-studies) | Projects and exercises from CS coursework | C - Python - Java |
+| [⚔️ desafio-felix3224-2025](https://github.com/felix3224/desafio-felix3224-2025) | 2025 technical challenge — problem solving & code organization | JavaScript |
+
 ---
 
 ## 🛠️ Tech Stack
@@ -100,18 +107,6 @@ This was my most recent project and the one where the concepts really clicked �
 </div>
 
 **Tools I work with:** Elastic Stack (ELK) · Zeek · Nmap · Hydra · VirtualBox · Filebeat · Kibana
-
----
-
-## 📂 Repositories
-
-| Project | Description | Stack |
-|---|---|---|
-| [ SOC-Automation-Lab](https://github.com/felix3224/soc-wazuh-homelab) | Detection of Mitre Atack: T1003 | Wazuh + Shuffle + TheHive |
-| [🛡️ Threat-Detection-Lab](https://github.com/felix3224/Threat-Detection-Lab) | SOC lab: attack detection with Zeek + ELK | Shell · Ubuntu · Elastic |
-| [🎮 rpg-python](https://github.com/felix3224/rpg-python) | Text RPG to practice OOP concepts | Python |
-| [⚔️ desafio-felix3224-2025](https://github.com/felix3224/desafio-felix3224-2025) | 2025 technical challenge — problem solving & code organization | JavaScript |
-| [🎓 University-studies](https://github.com/felix3224/University-studies) | Projects and exercises from CS coursework | C |
 
 ---
 
