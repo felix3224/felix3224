@@ -96,7 +96,7 @@ This lab simulates a small SOC environment where I monitor, detect, create Rule 
 
 ![Python](https://skillicons.dev/icons?i=python)
 ![C](https://skillicons.dev/icons?i=c)
-![JavaScript](https://skillicons.dev/icons?i=javascript)
+![Java](https://skillicons.dev/icons?i=java)
 
 **Data & Tools**
 
