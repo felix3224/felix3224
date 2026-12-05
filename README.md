@@ -7,16 +7,13 @@
 
 ---
 
-## 🧑‍💻 About Me
-
 I'm a **Computer Science student** (4/8) based in Brazil, building hands-on skills in **cybersecurity, SOC operations, and infrastructure monitoring**.
-
 My focus is on the **defensive side of security** — detecting real attacks, analyzing network traffic, and building functional lab environments that mirror production SOC workflows.
 
 - 🎓 **B.Sc. Computer Science** — currently in 4th semester
 - 🛡️ **Focus areas:** SOC Operations · Threat Detection · Incident Response
 - 🔬 **Currently building:** homelab environments with Wazuh/Elastic Stack, Zeek, Shuffle & Thehive
-- 📚 **Also studying:** Network, Databases, C, Python
+- 📚 **Also studying:** Network, Databases, C, Python, Java
 - 🌱 **Learning on the side:** English · Basketball
 
 ---
@@ -105,8 +102,6 @@ This lab simulates a small SOC environment where I monitor, detect, create Rule 
 ![GitHub](https://skillicons.dev/icons?i=github)
 
 </div>
-
-**Tools I work with:** Elastic Stack (ELK) · Zeek · Nmap · Hydra · VirtualBox · Filebeat · Kibana
 
 ---
 
